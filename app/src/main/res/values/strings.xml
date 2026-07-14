@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Simple Auto Clicker</string>
+    <string name="accessibility_service_description">Dipakai untuk mensimulasikan ketukan (tap) otomatis pada titik yang kamu tentukan sendiri.</string>
+</resources>
